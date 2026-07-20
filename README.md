@@ -7,7 +7,7 @@
   <a href="https://t.me/cmd388"><img src="https://img.shields.io/badge/TG-客服-cmd388-00d4aa?style=for-the-badge&logo=telegram" alt="Telegram"></a>
   <img src="https://img.shields.io/badge/Go-170K+_行代码-00ADD8?style=for-the-badge&logo=go" alt="Go">
   <img src="https://img.shields.io/badge/API-740+_接口-00d4aa?style=for-the-badge" alt="API">
-  <img src="https://img.shields.io/badge/覆盖-200+_国家-ffd700?style=for-the-badge" alt="Countries">
+  <img src="https://img.shields.io/badge/通道-57国_已接入-ffd700?style=for-the-badge" alt="Countries">
 </p>
 
 <p align="center">
@@ -27,8 +27,11 @@
 | **170,000+** | 行 Go 源码，真金白银写出来的 |
 | **740+** | 个 API 接口，商户入驻到资金结算全链路 |
 | **88+** | 条全球通道已对接上线 |
+| **57** | 国通道已接入，开户即享现成通道资源 |
 | **452** | 次数据库迭代，持续打磨 |
 | **200+** | 国家收付覆盖 |
+
+> 📋 **[57国通道覆盖清单](CHANNELS.md)** —— 每个国家的收款/代付方式详情
 
 ---
 
@@ -106,11 +109,25 @@
 
 ### 代付方式
 
-银行转账 / PIX / UPI / GCash / OVO / DANA / PromptPay / PayMaya / DuitNow / Alipay / WeChat / 数字人民币 / USDT(TRC20/ERC20) / 覆盖 200+ 国家
+银行转账 / PIX / UPI / GCash / OVO / DANA / PromptPay / PayMaya / DuitNow / M-Pesa / Mobile Money / USDT(TRC20/ERC20) / USDC / PYUSD —— **57国本地代付，开户即用**
 
-### 货币支持
+### 货币支持（57种 · 六大区域全覆盖）
 
-CNY / USD / EUR / GBP / JPY / KRW / HKD / TWD / SGD / AUD / CAD / CHF / NZD / BRL / MXN / ARS / CLP / COP / PEN / INR / PKR / BDT / IDR / VND / THB / PHP / MYR / KZT / TRY / RUB / UAH / AED / SAR / ILS / NGN / KES / ZAR / EGP / SEK / NOK / DKK / PLN / CZK / HUF / USDT —— **44 种全球主流货币自动识别**
+**美洲（10国）**：USD / CAD / MXN / BRL / ARS / CLP / COP / CRC / PAB / PEN
+
+**欧洲（11国）**：EUR / GBP / CHF / DKK / SEK / NOK / CZK / PLN / HUF / RON / BGN
+
+**亚太（14国）**：JPY / KRW / TWD / HKD / SGD / THB / MYR / IDR / PHP / VND / INR / PKR / AUD / NZD
+
+**中东（4国）**：AED / OMR / ILS / TRY
+
+**中亚（2国）**：KZT / KGS
+
+**非洲（13国）**：ZAR / NGN / GHS / KES / TZS / UGX / RWF / MWK / BWP / ZMW / CDF / XAF / XOF
+
+**加密货币（3种）**：USDT (TRC20/ERC20) / USDC (ERC20/Polygon) / PYUSD (ERC20)
+
+> **57种货币自动识别，每种货币背后都有对应的本地通道已接入。新商户开户即享现成通道资源，无需自行对接。**
 
 ---
 
